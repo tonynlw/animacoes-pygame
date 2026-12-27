@@ -10,13 +10,11 @@ Controles: Espaço pausa · S captura · R grava · Esc sai
 ## Árvore Lunar
 Uma luz cai, uma árvore cresce sob um planeta com anéis e uma cachoeira se forma.
 
-  https://github.com/user-attachments/assets/9d83e0f8-820c-42c8-bd25-1736bc9059cc
-  python arvore-lunar/paisagem.py
+https://github.com/user-attachments/assets/9d83e0f8-820c-42c8-bd25-1736bc9059cc
+
+    python arvore-lunar/paisagem.py
 
 Controles: Espaço pausa · R reinicia · S captura · Esc sai
 
 ## Instalação
     pip install pygame
-
-https://github.com/user-attachments/assets/9d83e0f8-820c-42c8-bd25-1736bc9059cc
-
